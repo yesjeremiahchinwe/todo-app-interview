@@ -1,0 +1,156 @@
+#root {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.todo-list {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.todo-item {
+  width: 100%;
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  gap: 1rem;
+  display: flex;
+  flex-direction: column;
+  cursor: grab;
+}
+
+.todo-item:active {
+  cursor: grabbing;
+  opacity: 0.6;
+}
+
+.todo-item h4 {
+  font-size: 2rem;
+  text-transform: capitalize;
+  text-align: left;
+}
+
+@media screen and (min-width: 700px) {
+  .todo-item {
+    max-width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .todo-item h4 {
+    max-width: 45%;
+  }
+}
+
+input[type="checkbox"] {
+  /* Make it bigger */
+  width: 20px;
+  height: 20px;
+
+  /* Smooth corners */
+  border-radius: 6px;
+
+  /* Better base styling */
+  border: 2px solid #555;
+  background-color: #fff;
+  cursor: pointer;
+
+  /* Remove default outline */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+input[type="checkbox"]:checked {
+  background-color: #213547;
+  border-color: #213547;
+}
+
+input[type="checkbox"]:checked::after {
+  content: "✔";
+  color: white;
+  font-size: 14px;
+}
+
+.form-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 1.2rem;
+  text-align: left;
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+}
+
+.form-group textarea {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: vertical;
+  min-height: 100px;
+  font-family: inherit;
+  resize: none;
+  margin-bottom: 1rem;
+}
+
+.form-group textarea:focus {
+  border-color: #213547;
+  outline: none;
+  box-shadow: 0 0 5px rgb(33, 53, 71, 0.3);
+}
+
+.form-btn {
+  align-self: flex-end;
+  margin: 0.5rem 0 2rem auto;
+  display: block;
+  width: fit-content;
+  background-color: #213547;
+  color: white;
+}
+
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.success-message {
+  color: green;
+  margin-bottom: 1rem;
+}
+
+.todo-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.todo-actions button {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+  display: block;
+  margin-top: -0.65rem;
+}

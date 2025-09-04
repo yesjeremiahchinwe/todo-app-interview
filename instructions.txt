@@ -1,0 +1,11 @@
+Olalekan Micheal
+3:22 PM
+Kanban Board (Drag & Drop)
+
+Implement a draggable Kanban board (e.g., To Do, In Progress, Done).
+
+Save board state to Laravel backend.
+
+Look for: state management, UX design, API syncing.
+Olalekan Micheal
+3:27 PM
